@@ -1,0 +1,292 @@
+===============================================================================
+                    DECODELABS - JAVA PROJECT 1
+                    NUMBER GAME - DEVELOPMENT NOTES
+                    Batch: 2026
+===============================================================================
+
+📌 PROJECT OVERVIEW
+-------------------------------------------------------------------------------
+Project Name:     Number Game
+Project Type:     Console-based Java Application
+Developer:        [Your Name]
+Company:          DecodeLabs
+Date Created:     [Current Date]
+Version:          1.0.0
+
+-------------------------------------------------------------------------------
+
+🎯 PROJECT OBJECTIVES
+-------------------------------------------------------------------------------
+1. Master Java's Random class for stochastic number generation
+2. Implement robust user input handling using Scanner
+3. Demonstrate proficiency in control flow (loops, conditionals)
+4. Practice exception handling (InputMismatchException)
+5. Build a complete, user-friendly gaming application
+6. Implement optional enhancements (score, attempts, multiple rounds)
+
+-------------------------------------------------------------------------------
+
+🔧 TECHNICAL SPECIFICATIONS
+-------------------------------------------------------------------------------
+Language:         Java 11+
+IDE:              VS Code with Java Extension Pack
+JDK Version:      [Your JDK Version]
+Main Class:       DecodeLabs_Java_P1.java
+Entry Point:      public static void main(String[] args)
+Package:          (Default package - no package structure required)
+
+-------------------------------------------------------------------------------
+
+📂 PROJECT STRUCTURE
+-------------------------------------------------------------------------------
+DecodeLabs_NumberGame/
+├── src/
+│   └── DecodeLabs_Java_P1.java    # Main application file
+├── .vscode/
+│   └── settings.json               # VS Code configuration
+├── README.md                       # Project documentation
+├── project_notes.txt               # This file
+└── bin/                           # Compiled classes (auto-generated)
+
+-------------------------------------------------------------------------------
+
+⚙️ DEPENDENCIES & REQUIREMENTS
+-------------------------------------------------------------------------------
+Java Dependencies:
+- java.util.Random    (for number generation)
+- java.util.Scanner   (for user input)
+- java.util.InputMismatchException  (for exception handling)
+
+No external libraries required - all standard Java SE libraries.
+No requirements.txt needed (Java uses Maven/Gradle for dependencies).
+
+-------------------------------------------------------------------------------
+
+🎮 GAME FEATURES IMPLEMENTED
+-------------------------------------------------------------------------------
+✅ Mandatory Features:
+   [✓] Random number generation (1-100)
+   [✓] User input handling via Scanner
+   [✓] High/Low feedback mechanism
+   [✓] Loop until correct guess
+   [✓] Exception handling
+   [✓] Clean code with conventions
+
+✅ Optional Enhancements:
+   [✓] Attempt limiter (10 attempts per round)
+   [✓] Multiple rounds (play again functionality)
+   [✓] Score calculation based on attempts
+   [✓] Session statistics tracking
+   [✓] Progress bar visualization
+   [✓] Smart hints for close guesses
+   [✓] Performance rating system
+   [✓] Colorful console output
+
+-------------------------------------------------------------------------------
+
+📊 SCORING SYSTEM
+-------------------------------------------------------------------------------
+Attempts Used  |  Score Awarded  |  Rating
+---------------|-----------------|------------------
+1 - 3          |  100 points     |  🌟 PERFECT
+4 - 5          |  80 points      |  🌟 AMAZING
+6 - 7          |  60 points      |  👏 GOOD
+8 - 10         |  40 points      |  💪 FAIR
+
+-------------------------------------------------------------------------------
+
+📈 STATISTICS TRACKED
+-------------------------------------------------------------------------------
+- Total Rounds Played
+- Total Rounds Won
+- Total Rounds Lost
+- Win Rate (%)
+- Average Attempts (when winning)
+- Performance Rating (Mastermind/Great/Good/Rookie)
+
+-------------------------------------------------------------------------------
+
+🔐 ERROR HANDLING STRATEGIES
+-------------------------------------------------------------------------------
+1. InputMismatchException:
+   - Catches non-numeric inputs
+   - Clears scanner buffer
+   - Prompts user to try again
+
+2. Range Validation:
+   - Ensures guesses are between 1-100
+   - Prevents out-of-range inputs
+
+3. Scanner Management:
+   - Single Scanner instance
+   - Proper closure at program end
+   - Buffer clearing after invalid input
+
+4. General Exceptions:
+   - Try-catch blocks throughout
+   - User-friendly error messages
+   - Program never crashes
+
+-------------------------------------------------------------------------------
+
+🚀 HOW TO RUN THE PROJECT
+-------------------------------------------------------------------------------
+Method 1 - VS Code:
+1. Open project in VS Code
+2. Click "Run" button (▶️) in top-right
+3. Or press Ctrl+F5 (Windows) / Cmd+F5 (Mac)
+
+Method 2 - Terminal:
+# Compile
+javac src/DecodeLabs_Java_P1.java
+
+# Run
+java -cp src DecodeLabs_Java_P1
+
+Method 3 - Debug Mode:
+1. Set breakpoints in VS Code
+2. Click "Run and Debug" (▶️ with bug icon)
+3. Choose "Java" environment
+
+-------------------------------------------------------------------------------
+
+🔄 VERSION HISTORY
+-------------------------------------------------------------------------------
+Version 1.0.0 (Current)
+- Initial release
+- All mandatory features implemented
+- All optional enhancements added
+- Full error handling
+- Complete documentation
+
+Future Updates (Planned):
+- [ ] GUI version with Swing/JavaFX
+- [ ] Database integration for high scores
+- [ ] Multiplayer mode
+- [ ] Difficulty levels
+- [ ] Timer mode
+- [ ] Sound effects
+
+-------------------------------------------------------------------------------
+
+🐛 KNOWN ISSUES & BUGS
+-------------------------------------------------------------------------------
+[None currently - all features tested and working]
+
+Testing Performed:
+✓ Numeric input validation
+✓ Range boundary testing (1 and 100)
+✓ Non-numeric input handling
+✓ Edge cases (0, 101, negative numbers)
+✓ Empty input scenarios
+✓ Multiple round transitions
+✓ Score calculation accuracy
+✓ Statistics tracking correctness
+
+-------------------------------------------------------------------------------
+
+📝 CODING STANDARDS FOLLOWED
+-------------------------------------------------------------------------------
+✓ Java Naming Conventions:
+  - Classes: PascalCase (DecodeLabs_Java_P1)
+  - Methods: camelCase (getValidGuess)
+  - Variables: camelCase (totalRounds)
+  - Constants: UPPER_SNAKE_CASE (MAX_ATTEMPTS)
+
+✓ Code Organization:
+  - Main method first
+  - Helper methods follow
+  - Constants at top
+  - Clear method separation
+
+✓ Documentation:
+  - JavaDoc comments for all methods
+  - Inline comments for complex logic
+  - Clear variable naming
+
+✓ Best Practices:
+  - Single responsibility principle
+  - DRY (Don't Repeat Yourself)
+  - Proper exception handling
+  - Resource management
+
+-------------------------------------------------------------------------------
+
+🎯 LEARNING OUTCOMES
+-------------------------------------------------------------------------------
+By completing this project, I have demonstrated:
+
+1. Java Fundamentals:
+   ✓ Object-Oriented Programming concepts
+   ✓ Class and method structure
+   ✓ Static vs instance methods
+
+2. Control Flow:
+   ✓ While loops and do-while loops
+   ✓ If-else conditions
+   ✓ Switch statements (if applicable)
+
+3. Exception Handling:
+   ✓ Try-catch blocks
+   ✓ Custom error messages
+   ✓ Input validation strategies
+
+4. User Interaction:
+   ✓ Command-line input/output
+   ✓ User-friendly interface
+   ✓ Clear feedback messages
+
+5. Algorithm Thinking:
+   ✓ Binary search optimization
+   ✓ Score calculation logic
+   ✓ Statistical computations
+
+-------------------------------------------------------------------------------
+
+💡 KEY LEARNINGS
+-------------------------------------------------------------------------------
+1. Scanner issues: Remember to handle nextInt() properly with nextLine()
+2. Random class: nextInt(bound) generates 0 to bound-1
+3. Input validation: Always validate before processing
+4. User experience: Clear messages improve game enjoyment
+5. Code organization: Well-structured code is easier to maintain
+6. Testing: Always test edge cases thoroughly
+
+-------------------------------------------------------------------------------
+
+📚 REFERENCES & RESOURCES
+-------------------------------------------------------------------------------
+- Oracle Java Documentation: https://docs.oracle.com/javase/
+- Java Tutorials: https://www.w3schools.com/java/
+- VS Code Java Extension: https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack
+- DecodeLabs Guidelines: [Link to internal docs]
+
+-------------------------------------------------------------------------------
+
+👨‍💻 DEVELOPER NOTES
+-------------------------------------------------------------------------------
+This project serves as the foundation for my Java development journey
+at DecodeLabs. The skills demonstrated here will be built upon in
+subsequent projects, leading to enterprise-level application development.
+
+Key Takeaways:
+- Always handle user input carefully
+- Never trust user input - validate everything
+- Clear communication improves user experience
+- Statistics and scoring add value to simple games
+- Modular code is easier to test and extend
+
+-------------------------------------------------------------------------------
+
+✅ COMPLETION CHECKLIST
+-------------------------------------------------------------------------------
+[✓] Code written and compiled successfully
+[✓] All features tested and working
+[✓] Error handling implemented
+[✓] Documentation completed
+[✓] Code review ready
+[✓] Project submission ready
+
+-------------------------------------------------------------------------------
+END OF NOTES
+===============================================================================
